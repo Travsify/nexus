@@ -11,6 +11,7 @@ import 'src/presentation/pages/review_page.dart';
 import 'src/presentation/pages/kyc_page.dart';
 import 'src/presentation/pages/transaction_history_page.dart';
 import 'src/presentation/pages/recipients_page.dart';
+import 'src/presentation/pages/success_page.dart';
 
 void main() {
   runApp(const ProviderScope(child: NexusApp()));
@@ -53,6 +54,7 @@ class NexusApp extends StatelessWidget {
             '/kyc': (context) => const KycPage(),
             '/history': (context) => const TransactionHistoryPage(),
             '/recipients': (context) => const RecipientsPage(),
+            '/success': (context) => const SuccessPage(),
           },
         );
       },
